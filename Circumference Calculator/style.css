@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTueV6rz10UndwgZKkXzVmVg_f53VHEgYKnYQ&s);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+}
+#myh1{
+    margin-top: 0px;
+    color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+     font-weight: 200;
+     letter-spacing: .1em;
+     word-spacing: .2em;
+     
+}
+.hello{
+    border: 3px solid rgb(216, 194, 194);
+    margin-top: 5px;
+}
+.lab{
+ background-color: blue;
+ padding-bottom: 3px;
+ font-family: Arial, Helvetica, sans-serif;
+ font-weight: 200;
+ font-style: italic;
+ font-size: large;
+}
+#mysubmit{
+    background-color: aqua;
+}
+#mysubmit:hover{
+    background-color:red;
+}

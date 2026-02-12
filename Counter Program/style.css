@@ -1,0 +1,27 @@
+#countlable{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: chartreuse;
+    font-weight: bold;
+    background-color: blue;
+    border-radius: 3px light rgb(3, 3, 41);
+}
+#buttoncontainer{
+    text-align:center;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.button{
+    padding: 10px 20px;
+    font-size: 1.2em;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    cursor:pointer;
+    transition:background-color cubic-bezier(0.785, 0.135, 0.15, 0.86);
+}
+.button:hover{
+    background-color: aqua;
+}
